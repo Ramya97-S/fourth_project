@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.talkpal.ai	TRUE	/	FALSE	1999999999	TP_Q	%7B%22uniqueId%22%3A%22bfc860cb6046ce99478e33f42a362a94%22%7D
+talkpal.ai	TRUE	/	FALSE	1999999999	SameSite	None
+
